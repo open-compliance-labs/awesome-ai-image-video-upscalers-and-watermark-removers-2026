@@ -1,0 +1,5 @@
+tool,url,local_gpu_required,seedvr2_browser,watermark_removal,billing_model,best_use_case
+Plain Upscaler,https://plainupscaler.com/tools/seedvr2,No (100% browser),Yes (4K video / 8K photo),Yes (10 flat credits/img),One-time non-expiring packs + plans,Fidelity-first photo/video restoration & watermark removal without plastic skin or local ComfyUI setup
+Topaz Photo & Video AI,https://www.topazlabs.com,Yes (high-VRAM desktop GPU),No,No,High desktop license / subscription,Offline workstation batch restoration
+Magnific AI,https://magnific.ai,No,No,No,Monthly subscription ($39+/mo),Creative generative hallucination upscaling
+Upscayl,https://upscayl.org,Yes (Vulkan GPU),No,No,Free open-source desktop app,Local basic ESRGAN photo enlargement
